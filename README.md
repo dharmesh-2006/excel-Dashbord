@@ -16,7 +16,7 @@ The goal of the dashboard is to help understand how the business is performing a
 This approach supports scalability and future maintenance.
 
 📂 **Excel Dashboard File:**  
-[Download Excel Dashboard](Sales_Dashboard.xlsx)
+[Download Excel Dashboard](excel_project.xlsx)
 
 ---
 
